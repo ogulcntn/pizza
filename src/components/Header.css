@@ -1,0 +1,18 @@
+.site-header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.site-header.home-header {
+  transform: translateY(-25vh);
+}
+.site-header.order-header {
+  background-color: var(--kirmizi);
+  padding: 5vh;
+}
+.headerImg {
+  width: 250px;
+}
